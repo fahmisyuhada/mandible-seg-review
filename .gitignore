@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.csv
+*.png
+*.pdf
